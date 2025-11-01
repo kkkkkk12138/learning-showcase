@@ -1,0 +1,22 @@
+{
+  "thoughtList": [
+    {
+      "id": 1,
+      "content": "今天整理了Vue3的组合式API笔记，发现setup语法比Options API更灵活，尤其是配合ref和reactive管理状态，以后项目要多尝试！",
+      "cover": "/leisure/thoughts/note.jpg", 
+      "time": "2025-11-10" 
+    },
+    {
+      "id": 2,
+      "content": "周末看了《代码整洁之道》，里面说“好代码是读出来的，不是写出来的”，突然明白之前写的代码为什么难维护——太在意实现，忽略了可读性。",
+      "cover": "/leisure/thoughts/book.jpg",
+      "time": "2025-11-08"
+    },
+    {
+      "id": 3,
+      "content": "第一次用Tailwind CSS写页面，不用再自己写复杂的CSS样式，直接用现成的工具类，效率提升好多！就是一开始记不住类名，得多用多练。",
+      "cover": "/leisure/thoughts/tailwind.jpg",
+      "time": "2025-11-05"
+    }
+  ]
+}

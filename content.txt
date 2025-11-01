@@ -1,0 +1,12 @@
+learning-showcase/          # 项目根目录​
+├─ .vscode/                 # VSCode配置（自动生成，不用管）​
+│  │  ├─ tech-stack.json    # 技术栈数据（新增技术只需加JSON条目）​
+│  │  ├─ projects.json      # 项目列表数据（新增项目加JSON条目）​
+│  │  └─ notes/             # 学习笔记（Markdown文件，按分类建子文件夹）​
+│  │     ├─ js/             # JS相关笔记（如“闭包.md”“异步.md”）​
+│  │     └─ vue/            # Vue相关笔记（如“组件化.md”“Hooks.md”）​
+│  ├─ App.vue               # 根组件（页面容器，放导航栏和路由出口）​
+│  └─ main.js               # 入口文件（初始化Vue、路由、状态管理）​
+├─ vite.config.js           # Vite配置（如端口号、插件，基本不用改）​
+├─ package.json             # 项目依赖（npm安装包的配置）​
+└─ README.md                # 项目说明（记录怎么启动、更新内容，方便自己回忆）

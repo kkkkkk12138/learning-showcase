@@ -1,0 +1,48 @@
+{
+  "projectList": [
+    {
+      "id": 1,
+      "name": "个人学习主页",
+      "description": "基于 Vue3 + Tailwind CSS 开发的个人学习展示平台，包含首页、技术栈、项目列表等模块，用于记录学习进度和技术沉淀。",
+      "techStack": ["Vue3", "Tailwind CSS", "Vite", "Vue Router", "Pinia"],
+      "status": "completed", 
+      "startTime": "2025-10",
+      "endTime": "2025-11",
+      "link": "#", 
+      "cover": "/covers/study-home.png" 
+    },
+    {
+      "id": 2,
+      "name": "待办事项管理系统",
+      "description": "支持任务添加、分类、优先级排序、进度跟踪的待办工具，数据本地存储，适配移动端和桌面端，提升学习和工作效率。",
+      "techStack": ["Vue3", "LocalStorage", "Tailwind CSS", "Vue Draggable"],
+      "status": "completed",
+      "startTime": "2025-09",
+      "endTime": "2025-10",
+      "link": "#",
+      "cover": "/covers/todo-app.png"
+    },
+    {
+      "id": 3,
+      "name": "前端技术博客",
+      "description": "计划开发的技术博客平台，支持 Markdown 编辑、文章分类、标签检索，后续将集成评论和阅读统计功能，用于分享前端学习笔记。",
+      "techStack": ["Vue3", "VitePress", "Markdown-It", "Tailwind CSS"],
+      "status": "ongoing",
+      "startTime": "2025-11",
+      "endTime": "2025-12",
+      "link": "#",
+      "cover": "/covers/blog-platform.png"
+    },
+    {
+      "id": 4,
+      "name": "天气查询工具",
+      "description": "调用第三方天气 API，实现实时天气查询、未来 7 天预报、空气质量展示，支持城市搜索和定位，界面简洁直观。",
+      "techStack": ["Vue3", "Axios", "天气 API", "Tailwind CSS"],
+      "status": "completed",
+      "startTime": "2025-08",
+      "endTime": "2025-09",
+      "link": "#",
+      "cover": "/covers/weather-app.png"
+    }
+  ]
+}

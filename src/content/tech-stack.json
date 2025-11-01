@@ -1,0 +1,67 @@
+{
+  "techCategories": [
+    {
+      "categoryName": "前端核心技术",
+      "icon": "💻",
+      "techList": [
+        {
+          "name": "Vue 3",
+          "proficiency": 85,
+          "description": "掌握组合式API（setup、ref、reactive）、生命周期钩子、父子组件通信，能独立开发中等复杂度单页应用"
+        },
+        {
+          "name": "HTML5/CSS3",
+          "proficiency": 90,
+          "description": "熟练使用语义化标签（header/nav/main）、Flex/Grid响应式布局、CSS变量、媒体查询，适配移动端到桌面端"
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "proficiency": 80,
+          "description": "精通箭头函数、解构赋值、Promise/async-await异步处理、数组方法（map/filter/reduce），能解决复杂数据逻辑"
+        },
+        {
+          "name": "Tailwind CSS",
+          "proficiency": 75,
+          "description": "熟悉常用工具类（flex/py-4/rounded-lg），能快速搭建统一风格界面，理解自定义主题（tailwind.config.js）配置"
+        }
+      ]
+    },
+    {
+      "categoryName": "构建与工程化",
+      "icon": "🔨",
+      "techList": [
+        {
+          "name": "Vite",
+          "proficiency": 70,
+          "description": "掌握项目初始化（npm create vite@latest）、配置别名（@指向src）、环境变量（.env.development）、Vue插件集成"
+        },
+        {
+          "name": "Git",
+          "proficiency": 85,
+          "description": "熟练使用提交（git commit）、分支管理（git branch/checkout）、合并（git merge/rebase）、远程仓库同步（git push/pull）"
+        }
+      ]
+    },
+    {
+      "categoryName": "开发辅助工具",
+      "icon": "🛠️",
+      "techList": [
+        {
+          "name": "Vue Router",
+          "proficiency": 75,
+          "description": "掌握路由配置（routes数组）、动态路由（:id）、嵌套路由（children）、路由守卫（beforeEach）实现权限控制"
+        },
+        {
+          "name": "Pinia",
+          "proficiency": 70,
+          "description": "理解状态管理逻辑，能创建Store（defineStore）、处理异步Action（async函数）、实现多组件状态共享"
+        },
+        {
+          "name": "Chrome DevTools",
+          "proficiency": 80,
+          "description": "熟练使用Elements调试样式、Console打印日志/断点、Network分析接口请求、Performance分析页面加载性能"
+        }
+      ]
+    }
+  ]
+}

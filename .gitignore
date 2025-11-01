@@ -1,0 +1,8 @@
+# 依赖文件夹
+node_modules/
+
+# Vite缓存
+.vite/
+
+# 环境变量（若有）
+.env*

@@ -1,0 +1,32 @@
+{
+  "timelineList": [
+    {
+      "id": 1,
+      "time": "2025-11-15", 
+      "title": "完成Vue3学习主页开发", 
+      "description": "从0搭建Vue3项目，实现首页、技术栈、项目、休闲4个模块，掌握路由、组件复用、数据分离等核心知识点。", 
+      "cover": "/leisure/timeline/project-done.jpg" 
+    },
+    {
+      "id": 2,
+      "time": "2025-10-20",
+      "title": "学会Tailwind CSS",
+      "description": "通过官方文档和实战案例，掌握Tailwind CSS的工具类用法，不用写原生CSS就能快速实现响应式界面。",
+      "cover": "/leisure/timeline/tailwind-learn.jpg"
+    },
+    {
+      "id": 3,
+      "time": "2025-09-05",
+      "title": "开始学习Vue3",
+      "description": "放弃Vue2，直接上手Vue3组合式API，从setup语法、ref/reactive开始，每天学习1小时，做笔记总结。",
+      "cover": "/leisure/timeline/vue3-start.jpg"
+    },
+    {
+      "id": 4,
+      "time": "2025-08-10",
+      "title": "确定前端学习方向",
+      "description": "对比后端、UI设计后，选择前端开发作为主要方向，目标是3个月内完成第一个个人项目。",
+      "cover": "/leisure/timeline/goal-set.jpg"
+    }
+  ]
+}
